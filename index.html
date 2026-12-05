@@ -670,7 +670,7 @@ footer code{font-family:var(--tech);letter-spacing:.1em;color:var(--cyan)}
 var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var FINE=matchMedia('(pointer: fine)').matches;
-var ART='../lucu/ai/';
+var ART='ai/';
 function icons(){try{lucide.createIcons({attrs:{'stroke-width':2}})}catch(e){}}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function sleep(ms){return new Promise(function(r){setTimeout(r,RM?Math.min(ms,120):ms)})}
